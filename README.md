@@ -6,21 +6,21 @@ Basic c++ calculator that performs arithmetic operations
 - Shows "INVALID OPERATOR"
 
 ## How to run
-1 Compile
-  g++ calculator.cpp
-2 Run 
-  ./a.out
+-1 Compile
+  -g++ calculator.cpp
+-2 Run 
+  -./a.out
 
 ## Sample output
-  Enter the first number
-  12
-  Enter the operator + - * / %
-  *
-  Enter the second number
-  5
-  Result: 60
-  Enter Y or y for calculating again otherwise enter n or N
-  n
+  -Enter the first number
+  -12
+  -Enter the operator + - * / %
+  -*
+  -Enter the second number
+  -5
+  -Result: 60
+  -Enter Y or y for calculating again otherwise enter n or N
+  -n
 
 ## Concept used
   - Input and output with 'cin' and 'cout'
