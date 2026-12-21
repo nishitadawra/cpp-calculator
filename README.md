@@ -1,32 +1,41 @@
 # cpp-calculator
-Basic c++ calculator that performs arithmetic operations
+
+Basic C++ calculator that performs arithmetic operations.
+
 ## Features
-- Addition,Subtraction,Division,Multiplication,Modulus
-- Handles division with zero (Undefined)
-- Shows "INVALID OPERATOR"
+- Addition, subtraction, multiplication, division, and modulus
+- Handles division by zero (shows "Undefined")
+- Shows "Invalid Operator" for a wrong operator
+- Lets you calculate again without restarting
 
 ## How to run
-1 Compile<br>
-    g++ calculator.cpp<br>
-2 Run <br>
-    ./a.out<br>
+1. Compile:
+   ```
+   g++ calculator.cpp
+   ```
+2. Run:
+   ```
+   ./a.out
+   ```
 
 ## Sample output
-  Enter the first number<br>
-  12<br>
-  Enter the operator + - * / %<br>
-  *<br>
-  Enter the second number<br>
-  5<br>
-  Result: 60<br>
-  Enter Y or y for calculating again otherwise enter n or N<br>
-  n<br>
+```
+Enter the first number
+12
+Enter the operator + - * / %
+*
+Enter the second number
+5
+Result: 60
+Enter y or Y for calculating again otherwise enter n or N
+n
+```
 
-## Concept used
-  - Input and output with 'cin' and 'cout'
-  - 'if/else if' conditions
-  - 'do-while' loop
-  - 'fmod()' from '<cmath>' for modulus
+## Concepts used
+- Input and output with `cin` and `cout`
+- `if / else if` conditions
+- `do-while` loop
+- `fmod()` from `<cmath>` for modulus
 
 ## Author
-   Nishita
+Nishita
