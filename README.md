@@ -7,7 +7,7 @@ Basic c++ calculator that performs arithmetic operations
 
 ## How to run
 1 Compile<br>
-  -g++ calculator.cpp<br>
+    g++ calculator.cpp<br>
 2 Run <br>
     ./a.out<br>
 
