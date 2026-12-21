@@ -30,7 +30,7 @@ Result: 60
 Enter y or Y for calculating again otherwise enter n or N
 n
 ```
-![Calculator screenshot](screenshot.png)
+![Calculator screenshot](Screenshot.png)
 
 ## Concepts used
 - Input and output with `cin` and `cout`
