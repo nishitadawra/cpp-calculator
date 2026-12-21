@@ -30,5 +30,3 @@ Basic c++ calculator that performs arithmetic operations
 
 ## Author
    Nishita
-  
-  
