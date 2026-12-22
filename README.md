@@ -39,4 +39,5 @@ n
 - `fmod()` from `<cmath>` for modulus
 
 ## Author
-Nishita
+Nishita Dawra
+
